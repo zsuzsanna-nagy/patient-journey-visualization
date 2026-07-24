@@ -1,0 +1,3060 @@
+{
+  "eventTypes": [
+    {
+      "name": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "type": "time"
+        },
+        {
+          "name": "DischargeDateTime",
+          "type": "time"
+        }
+      ]
+    }
+  ],
+  "objectTypes": [
+    {
+      "name": "Patient"
+    },
+    {
+      "name": "Encounter"
+    },
+    {
+      "name": "Diagnosis"
+    },
+    {
+      "name": "Procedure"
+    },
+    {
+      "name": "Document"
+    },
+    {
+      "name": "Practitioner"
+    },
+    {
+      "name": "Department"
+    }
+  ],
+  "objects": [
+    {
+      "id": "patient_87",
+      "type": "Patient",
+      "attributes": [
+        {
+          "name": "GivenName",
+          "value": "Patient"
+        },
+        {
+          "name": "FamilyName",
+          "value": "87"
+        },
+        {
+          "name": "BirthDate",
+          "value": "1962-11-15"
+        },
+        {
+          "name": "Gender",
+          "value": "Male"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_85050",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 1"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_25449",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 2"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_60805",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 3"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_39125",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 4"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_55621",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 5"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_95487",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 6"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_16259",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 7"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_49120",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 8"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_83821",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 9"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "practitioner_66261",
+      "type": "Practitioner",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Practitioner 10"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "department_73",
+      "type": "Department",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Laboratory"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "department_33",
+      "type": "Department",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "X-ray"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "department_30",
+      "type": "Department",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Traumatology"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "department_79",
+      "type": "Department",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Pulmonology"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "department_21",
+      "type": "Department",
+      "attributes": [
+        {
+          "name": "Name",
+          "value": "Ultrasound"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "encounter_162389",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2025-11-21T04:11:36+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2025-12-23T13:42:24.960000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_162389_28014_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "28014"
+        },
+        {
+          "name": "Description",
+          "value": "Complete blood count, automated, Type IV"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_162389",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_83821",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_1",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 1."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_162389",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_279983",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2025-12-27T13:42:24.960000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-01-13T18:54:01.920000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_279983_88460_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "88460"
+        },
+        {
+          "name": "Description",
+          "value": "Blood draw"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_279983",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_2",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 2."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_279983",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_613017",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-02-07T18:54:01.920000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-04-12T04:14:37.440000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_613017_11301_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "11301"
+        },
+        {
+          "name": "Description",
+          "value": "Follow-up examination, consultation"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_613017",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_3",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 3."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_613017",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_630228",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-04-29T04:14:37.440000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-04-29T05:15:06.240000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_39125",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_33",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_630228_N2010_1",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "N2010"
+        },
+        {
+          "name": "Description",
+          "value": "Ureteral calculi"
+        },
+        {
+          "name": "Type",
+          "value": "Discharge"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_630228",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_39125",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "procedure_630228_83000_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "83000"
+        },
+        {
+          "name": "Description",
+          "value": "Immobilization with a bandage"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_630228",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_4",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "Anamnesis"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic Anamnesis content for patient 87, activity 4."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_630228",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "document_87_5",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 4."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_630228",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_987606",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-05-07T05:15:06.240000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-05-07T05:43:11.040000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_79",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_987606_U9990_1",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "U9990"
+        },
+        {
+          "name": "Description",
+          "value": "Sine morbo"
+        },
+        {
+          "name": "Type",
+          "value": "Discharge"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_987606_Z1390_2",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "Z1390"
+        },
+        {
+          "name": "Description",
+          "value": "Screening test, unspecified"
+        },
+        {
+          "name": "Type",
+          "value": "Comorbidity"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "procedure_987606_24640_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "24640"
+        },
+        {
+          "name": "Description",
+          "value": "Gamma-glutamyl transferase assay"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_6",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "Anamnesis"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic Anamnesis content for patient 87, activity 5."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "document_87_7",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 5."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_280100",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-05-23T05:43:11.040000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-06-22T06:01:11.040000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_280100_21312_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "21312"
+        },
+        {
+          "name": "Description",
+          "value": "Glucose determination by the hexokinase method"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_280100",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_39125",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_8",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 6."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_280100",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_413831",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-07-03T06:01:11.040000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-07-15T07:55:05.280000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_413831_11030_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "11030"
+        },
+        {
+          "name": "Description",
+          "value": "Emergency patient triage"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_413831",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_9",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 7."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_413831",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_713187",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-07-18T07:55:05.280000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-07-29T22:29:18.720000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_713187_21130_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "21130"
+        },
+        {
+          "name": "Description",
+          "value": "Uric acid determination"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_713187",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_10",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 8."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_713187",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_281732",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-08-08T22:29:18.720000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-08-21T20:51:58.080000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_281732_19191_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "19191"
+        },
+        {
+          "name": "Description",
+          "value": "Microbiological sampling into solid transport medium"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_281732",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_39125",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_11",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 9."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_281732",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_783646",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-08-26T20:51:58.080000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-09-21T17:18:07.680000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_783646_13623_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "13623"
+        },
+        {
+          "name": "Description",
+          "value": "Range of motion assessment of the joints of the extremities"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_783646",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_12",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 10."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_783646",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_337232",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-10-05T17:18:07.680000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-11-15T22:29:44.640000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_337232_21411_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "21411"
+        },
+        {
+          "name": "Description",
+          "value": "Triglycerides"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_337232",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_13",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 11."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_337232",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_628790",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-11-22T22:29:44.640000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-12-20T10:30:27.840000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_628790_21120_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "21120"
+        },
+        {
+          "name": "Description",
+          "value": "Urea determination in serum"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_628790",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_55621",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_14",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 12."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_628790",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_991081",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-12-29T10:30:27.840000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-01-30T22:35:47.520000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_991081_12301_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "12301"
+        },
+        {
+          "name": "Description",
+          "value": "Hearing threshold measurement (air + bone, middle ear + masking)"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_991081",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_49120",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_15",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 13."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_991081",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_127946",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-02-28T22:35:47.520000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-08-17T17:23:27.360000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_127946_11041_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "11041"
+        },
+        {
+          "name": "Description",
+          "value": "Examination"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_127946",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_16",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 14."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_127946",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_232461",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-08-29T17:23:27.360000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-09-09T18:25:05.280000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_232461_21120_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "21120"
+        },
+        {
+          "name": "Description",
+          "value": "Urea determination in serum"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_232461",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_17",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 15."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_232461",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_727514",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-09-28T18:25:05.280000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-09-28T19:05:33.120000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_21",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_727514_E0790_1",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "E0790"
+        },
+        {
+          "name": "Description",
+          "value": "Thyroid disease, unspecified"
+        },
+        {
+          "name": "Type",
+          "value": "Discharge"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_727514_E5690_2",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "E5690"
+        },
+        {
+          "name": "Description",
+          "value": "Vitamin deficiency, unspecified"
+        },
+        {
+          "name": "Type",
+          "value": "Comorbidity"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_727514_E7490_3",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "E7490"
+        },
+        {
+          "name": "Description",
+          "value": "Disorders of carbohydrate metabolism, unspecified"
+        },
+        {
+          "name": "Type",
+          "value": "Comorbidity"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "procedure_727514_25310_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "25310"
+        },
+        {
+          "name": "Description",
+          "value": "Antibiogram, aerobic, using at least 10 antibiotics"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 2
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_18",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "Anamnesis"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic Anamnesis content for patient 87, activity 16."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "document_87_19",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 16."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_520991",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-10-22T19:05:33.120000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-11-19T07:07:42.720000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_520991_22552_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "22552"
+        },
+        {
+          "name": "Description",
+          "value": "Determination of formed elements in urine sediment by automated analysis, including microscopic review if necessary"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_520991",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_20",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 17."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_520991",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_168751",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-12-14T07:07:42.720000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-12-14T07:52:12.480000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_33",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_168751_S6230_1",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "S6230"
+        },
+        {
+          "name": "Description",
+          "value": "Fracture of other metacarpal bones"
+        },
+        {
+          "name": "Type",
+          "value": "Discharge"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_168751",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "procedure_168751_36138_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "36138"
+        },
+        {
+          "name": "Description",
+          "value": "Ultrasound examination of the gastrointestinal tract"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_168751",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_21",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "Anamnesis"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic Anamnesis content for patient 87, activity 18."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_168751",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "document_87_22",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 18."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_168751",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_569905",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2028-01-08T07:52:12.480000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2028-01-08T08:45:03.360000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_30",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "diagnosis_569905_S6260_1",
+      "type": "Diagnosis",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "S6260"
+        },
+        {
+          "name": "Description",
+          "value": "Fracture of other fingers"
+        },
+        {
+          "name": "Type",
+          "value": "Discharge"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_569905",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "recorder"
+        }
+      ]
+    },
+    {
+      "id": "procedure_569905_13623_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "13623"
+        },
+        {
+          "name": "Description",
+          "value": "Range of motion assessment of the joints of the extremities"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_569905",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_23",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "Anamnesis"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic Anamnesis content for patient 87, activity 19."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_569905",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "document_87_24",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 19."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_569905",
+          "qualifier": "encounter"
+        }
+      ]
+    },
+    {
+      "id": "encounter_837139",
+      "type": "Encounter",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2028-01-29T08:45:03.360000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2028-02-26T13:25:08.160000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        }
+      ]
+    },
+    {
+      "id": "procedure_837139_89442_1",
+      "type": "Procedure",
+      "attributes": [
+        {
+          "name": "Code",
+          "value": "89442"
+        },
+        {
+          "name": "Description",
+          "value": "Pulse oximetry"
+        },
+        {
+          "name": "Laterality",
+          "value": "NotApplicable"
+        },
+        {
+          "name": "Quantity",
+          "value": 1
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_837139",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "performer"
+        }
+      ]
+    },
+    {
+      "id": "document_87_25",
+      "type": "Document",
+      "attributes": [
+        {
+          "name": "Type",
+          "value": "TestResults"
+        },
+        {
+          "name": "Content",
+          "value": "Synthetic TestResults content for patient 87, activity 20."
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "encounter_837139",
+          "qualifier": "encounter"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "event_encounter_162389",
+      "type": "Encounter",
+      "time": "2025-11-21T04:11:36+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2025-11-21T04:11:36+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2025-12-23T13:42:24.960000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_162389",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_162389_28014_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_1",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_279983",
+      "type": "Encounter",
+      "time": "2025-12-27T13:42:24.960000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2025-12-27T13:42:24.960000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-01-13T18:54:01.920000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_279983",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_279983_88460_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_2",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_613017",
+      "type": "Encounter",
+      "time": "2026-02-07T18:54:01.920000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-02-07T18:54:01.920000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-04-12T04:14:37.440000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_613017",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_613017_11301_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_3",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_630228",
+      "type": "Encounter",
+      "time": "2026-04-29T04:14:37.440000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-04-29T04:14:37.440000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-04-29T05:15:06.240000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_630228",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_39125",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_33",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "diagnosis_630228_N2010_1",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "procedure_630228_83000_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_4",
+          "qualifier": "document"
+        },
+        {
+          "objectId": "document_87_5",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_987606",
+      "type": "Encounter",
+      "time": "2026-05-07T05:15:06.240000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-05-07T05:15:06.240000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-05-07T05:43:11.040000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_987606",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_16259",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_79",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "diagnosis_987606_U9990_1",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "diagnosis_987606_Z1390_2",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "procedure_987606_24640_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_6",
+          "qualifier": "document"
+        },
+        {
+          "objectId": "document_87_7",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_280100",
+      "type": "Encounter",
+      "time": "2026-05-23T05:43:11.040000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-05-23T05:43:11.040000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-06-22T06:01:11.040000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_280100",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_280100_21312_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_8",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_413831",
+      "type": "Encounter",
+      "time": "2026-07-03T06:01:11.040000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-07-03T06:01:11.040000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-07-15T07:55:05.280000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_413831",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_413831_11030_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_9",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_713187",
+      "type": "Encounter",
+      "time": "2026-07-18T07:55:05.280000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-07-18T07:55:05.280000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-07-29T22:29:18.720000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_713187",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_713187_21130_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_10",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_281732",
+      "type": "Encounter",
+      "time": "2026-08-08T22:29:18.720000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-08-08T22:29:18.720000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-08-21T20:51:58.080000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_281732",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_281732_19191_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_11",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_783646",
+      "type": "Encounter",
+      "time": "2026-08-26T20:51:58.080000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-08-26T20:51:58.080000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-09-21T17:18:07.680000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_783646",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_783646_13623_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_12",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_337232",
+      "type": "Encounter",
+      "time": "2026-10-05T17:18:07.680000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-10-05T17:18:07.680000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-11-15T22:29:44.640000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_337232",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_337232_21411_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_13",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_628790",
+      "type": "Encounter",
+      "time": "2026-11-22T22:29:44.640000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-11-22T22:29:44.640000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2026-12-20T10:30:27.840000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_628790",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_628790_21120_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_14",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_991081",
+      "type": "Encounter",
+      "time": "2026-12-29T10:30:27.840000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2026-12-29T10:30:27.840000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-01-30T22:35:47.520000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_991081",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_991081_12301_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_15",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_127946",
+      "type": "Encounter",
+      "time": "2027-02-28T22:35:47.520000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-02-28T22:35:47.520000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-08-17T17:23:27.360000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_127946",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_127946_11041_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_16",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_232461",
+      "type": "Encounter",
+      "time": "2027-08-29T17:23:27.360000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-08-29T17:23:27.360000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-09-09T18:25:05.280000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_232461",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_25449",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_232461_21120_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_17",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_727514",
+      "type": "Encounter",
+      "time": "2027-09-28T18:25:05.280000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-09-28T18:25:05.280000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-09-28T19:05:33.120000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_727514",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_66261",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_21",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "diagnosis_727514_E0790_1",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "diagnosis_727514_E5690_2",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "diagnosis_727514_E7490_3",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "procedure_727514_25310_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_18",
+          "qualifier": "document"
+        },
+        {
+          "objectId": "document_87_19",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_520991",
+      "type": "Encounter",
+      "time": "2027-10-22T19:05:33.120000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-10-22T19:05:33.120000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-11-19T07:07:42.720000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_520991",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_520991_22552_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_20",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_168751",
+      "type": "Encounter",
+      "time": "2027-12-14T07:07:42.720000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2027-12-14T07:07:42.720000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2027-12-14T07:52:12.480000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_168751",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_60805",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_33",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "diagnosis_168751_S6230_1",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "procedure_168751_36138_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_21",
+          "qualifier": "document"
+        },
+        {
+          "objectId": "document_87_22",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_569905",
+      "type": "Encounter",
+      "time": "2028-01-08T07:52:12.480000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2028-01-08T07:52:12.480000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2028-01-08T08:45:03.360000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_569905",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_95487",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_30",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "diagnosis_569905_S6260_1",
+          "qualifier": "diagnosis"
+        },
+        {
+          "objectId": "procedure_569905_13623_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_23",
+          "qualifier": "document"
+        },
+        {
+          "objectId": "document_87_24",
+          "qualifier": "document"
+        }
+      ]
+    },
+    {
+      "id": "event_encounter_837139",
+      "type": "Encounter",
+      "time": "2028-01-29T08:45:03.360000+00:00",
+      "attributes": [
+        {
+          "name": "AdmissionDateTime",
+          "value": "2028-01-29T08:45:03.360000+00:00"
+        },
+        {
+          "name": "DischargeDateTime",
+          "value": "2028-02-26T13:25:08.160000+00:00"
+        }
+      ],
+      "relationships": [
+        {
+          "objectId": "patient_87",
+          "qualifier": "patient"
+        },
+        {
+          "objectId": "encounter_837139",
+          "qualifier": "encounter"
+        },
+        {
+          "objectId": "practitioner_85050",
+          "qualifier": "primary practitioner"
+        },
+        {
+          "objectId": "department_73",
+          "qualifier": "department"
+        },
+        {
+          "objectId": "procedure_837139_89442_1",
+          "qualifier": "procedure"
+        },
+        {
+          "objectId": "document_87_25",
+          "qualifier": "document"
+        }
+      ]
+    }
+  ]
+}
