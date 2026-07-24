@@ -1,0 +1,1013 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #18212f;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #617089;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #617089;
+  line-height: 1.5;
+}
+
+.section-heading {
+  margin-bottom: 16px;
+}
+
+.compact-heading {
+  margin-bottom: 4px;
+}
+
+.patient-panel {
+  min-width: 280px;
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid #d9e0eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(38, 55, 77, 0.08);
+}
+
+.patient-select-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #617089;
+}
+
+.patient-select {
+  width: 100%;
+  border: 1px solid #cfd9e7;
+  border-radius: 12px;
+  background: #fff;
+  padding: 8px 10px;
+  color: #18212f;
+}
+
+.patient-facts {
+  display: grid;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #edf1f6;
+}
+
+.patient-summary .field {
+  grid-template-columns: 80px 1fr;
+}
+
+.overview-section,
+.projection-section {
+  margin-top: 24px;
+}
+
+.timeline {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 12px 4px 28px;
+  scroll-snap-type: x proximity;
+}
+
+.encounter-card {
+  flex: 0 0 280px;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid #dce3ed;
+  box-shadow: 0 14px 38px rgba(38, 55, 77, 0.12);
+  scroll-snap-align: start;
+}
+
+.compact-encounter-card {
+  flex: 1 1 auto;
+  max-width: none;
+  box-shadow: none;
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.encounter-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.encounter-card h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef6f0;
+  color: #2d6d45;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.care-summary {
+  display: grid;
+  gap: 0px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 8px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.field-label {
+  color: #897961;
+  font-weight: 700;
+}
+
+.field-value {
+  color: #18212f;
+}
+
+.inner-section {
+  padding: 8px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid #e5ebf2;
+}
+
+.inner-section h3 {
+  margin-bottom: 0px;
+  padding-bottom: 5px;
+  font-size: 0.98rem;
+}
+
+.object-list {
+  display: grid;
+  gap: 10px;
+}
+
+.object-card {
+  padding: 12px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #dfe6ef;
+}
+
+.object-title {
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.description {
+  margin-bottom: 8px;
+  color: black;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.document-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.document-chip {
+  cursor: pointer;
+  border: 1px solid #cfd9e7;
+  background: #ffffff;
+  color: #23324a;
+  padding: 8px 12px;
+  border-radius: 999px;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.document-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(38, 55, 77, 0.12);
+}
+
+.projection-section {
+  padding-top: 8px;
+}
+
+.projection-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.tab-button {
+  cursor: pointer;
+  border: 1px solid #cfd9e7;
+  color: #23324a;
+  background: #fff;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.tab-button.active {
+  color: #fff;
+  background: #23324a;
+  border-color: #23324a;
+}
+
+.projection-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  gap: 18px;
+  align-items: start;
+}
+
+.projection-main,
+.detail-panel {
+  min-height: 300px;
+}
+
+.detail-panel {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid #d9e0eb;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 38px rgba(38, 55, 77, 0.12);
+}
+
+.detail-panel-header h3 {
+  margin: 0 0 12px;
+}
+
+.swimlane-scroll {
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.swimlane-grid {
+  display: grid;
+  min-width: max-content;
+  border: 1px solid #d9e0eb;
+  border-radius: 18px;
+  overflow: visible;
+  background: #fff;
+}
+
+.swimlane-corner,
+.swimlane-time,
+.swimlane-resource,
+.swimlane-cell {
+  border-right: 1px solid #edf1f6;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.swimlane-corner,
+.swimlane-time {
+  background: #f8fafc;
+  padding: 12px;
+  font-size: 0.82rem;
+}
+
+.swimlane-time {
+  display: grid;
+  gap: 4px;
+  color: #4f5c70;
+}
+
+.swimlane-corner,
+.swimlane-time strong {
+  color: #18212f;
+  font-size: 0.78rem;
+}
+
+.swimlane-row-fragment {
+  display: contents;
+}
+
+.swimlane-resource {
+  padding: 14px 12px;
+  font-weight: 800;
+  color: #23324a;
+  background: #fbfcfe;
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+}
+
+.swimlane-cell {
+  min-height: 82px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.swimlane-block {
+  cursor: pointer;
+  width: 100%;
+  min-height: 56px;
+  min-width: 100px;
+  display: grid;
+  gap: 3px;
+  text-align: left;
+  border: 1px solid #bbc4d2;
+  border-left: 6px solid #6d7f99;
+  border-radius: 12px;
+  background: #dcdff5;
+  padding: 5px 5px;
+  color: #18212f;
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.swimlane-block:hover {
+  transform: translateY(-1px);
+  border-color: #23324a;
+  background-color: #868f9d;
+  color: white;
+  box-shadow: 0 8px 20px rgba(38, 55, 77, 0.14);
+}
+
+.swimlane-block.selected {
+  transform: translateY(-1px);
+  border-color: #23324a;
+  background-color: #23324a;
+  color: white;
+  box-shadow: 0 8px 20px rgba(38, 55, 77, 0.14);
+}
+
+.block-care-type {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #617089;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.swimlane-block:hover .block-care-type {
+  color: white;
+}
+
+.swimlane-block.selected .block-care-type {
+  color: white;
+}
+
+.block-label {
+  font-size: 0.86rem;
+  line-height: 1.25;
+  white-space: pre-line;
+}
+
+.care-type-ambulatory {
+  border-left-color: #2f80ed;
+}
+
+.care-type-inpatient,
+.care-type-hospital {
+  border-left-color: #9b51e0;
+}
+
+.care-type-emergency {
+  border-left-color: #eb5757;
+}
+
+.projection-empty {
+  padding: 24px;
+  border: 1px dashed #cfd9e7;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.empty {
+  margin: 0;
+  color: #7a8799;
+  font-size: 0.9rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.48);
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  z-index: 50;
+}
+
+.modal {
+  width: min(900px, 100%);
+  max-height: 84vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding: 18px 22px;
+  border-bottom: 1px solid #e7edf5;
+}
+
+.modal-header h2 {
+  margin: 0;
+}
+
+.close-button {
+  cursor: pointer;
+  border: 0;
+  background: #18212f;
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+.modal pre {
+  margin: 0;
+  padding: 22px;
+  overflow: auto;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+.error {
+  color: #b42318;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .projection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-panel {
+    position: static;
+    max-height: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 18px;
+  }
+
+  .page-header {
+    display: grid;
+  }
+
+  .encounter-card {
+    flex-basis: 88vw;
+    max-width: 88vw;
+  }
+
+  .compact-encounter-card {
+    max-width: none;
+  }
+
+  .field {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+/* Transposed resource projection: rows are care activities, columns are resources. */
+.swimlane-grid.transposed .swimlane-resource-header,
+.swimlane-grid.transposed .swimlane-time-vertical {
+  border-right: 1px solid #edf1f6;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.swimlane-resource-header {
+  background: #f8fafc;
+  padding: 12px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #23324a;
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+}
+
+.swimlane-time-vertical {
+  padding: 12px;
+  background: #fbfcfe;
+  min-height: 82px;
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  color: #4f5c70;
+  font-size: 0.82rem;
+}
+
+.swimlane-time-vertical strong {
+  color: #18212f;
+}
+
+.swimlane-grid.transposed .swimlane-cell {
+  min-height: 82px;
+}
+
+
+/* Version 6: selected encounter details are placed above the timeline. */
+.projection-detail-top {
+  margin-bottom: 18px;
+  border: 1px solid #d9e0eb;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 38px rgba(38, 55, 77, 0.10);
+}
+
+.projection-main {
+  width: 100%;
+}
+
+.encounter-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.compact-card-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.compact-card-content .care-summary {
+  flex: 0 0 0px;
+  min-width: 280px;
+  /*
+  padding: 12px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid #e5ebf2;*/
+  align-self: flex-start;
+}
+
+.compact-card-content .inner-section {
+  flex: 1 1 260px;
+  min-width: 240px;
+}
+
+.compact-encounter-card {
+  gap: 12px;
+}
+
+.compact-encounter-card .encounter-card-header {
+  padding-bottom: 10px;
+}
+
+.compact-encounter-card .object-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.compact-encounter-card .object-card {
+  flex: 1 1 210px;
+  min-width: 190px;
+}
+
+.compact-encounter-card .document-list {
+  align-content: flex-start;
+}
+
+/* Version 7 refinements */
+.projection-detail-top .detail-panel-header h3 {
+  display: none;
+}
+
+/* Keep the tab selector close to the timeline so users can switch views without scrolling back above the selected card. */
+.projection-detail-top + .projection-tabs {
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+
+/* Diagnosis and performed-service objects in the selected card are arranged next to each other. */
+.compact-encounter-card .inner-section:not(:has(.document-list)) .object-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Documents are listed vertically because they are navigation targets rather than detailed clinical objects. */
+.compact-encounter-card .document-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.compact-encounter-card .document-chip {
+  border-radius: 12px;
+  width: 100%;
+  text-align: left;
+}
+
+/* Version 8 refinements */
+.overview-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+}
+
+.overview-filter-label {
+  display: grid;
+  gap: 6px;
+  min-width: 220px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #617089;
+}
+
+.overview-filter {
+  min-width: 220px;
+}
+
+.see-more-button {
+  cursor: pointer;
+  margin-top: 10px;
+  border: 1px solid #cfd9e7;
+  background: #fff;
+  color: #23324a;
+  padding: 7px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.see-more-button:hover {
+  border-color: #23324a;
+  box-shadow: 0 6px 16px rgba(38, 55, 77, 0.10);
+}
+
+.modal-object-list {
+  padding: 20px;
+  overflow: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.modal-object-list .object-card {
+  flex: 0 1 240px;
+  min-width: 220px;
+}
+
+.swimlane-cell.compact-cell {
+  width: 112px;
+  min-width: 112px;
+  min-height: 72px;
+  padding: 6px;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compact-cell .swimlane-block {
+  min-height: 44px;
+  padding: 6px 7px;
+  border-radius: 10px;
+}
+
+.compact-cell .block-care-type {
+  font-size: 0.68rem;
+}
+
+.compact-cell .block-label {
+  font-size: 0.78rem;
+  line-height: 1.18;
+}
+
+.swimlane-time {
+  width: 112px;
+  min-width: 112px;
+  padding: 8px 6px;
+  text-align: center;
+  justify-content: center;
+  align-content: center;
+}
+
+.swimlane-resource {
+  min-height: 72px;
+}
+
+@media (max-width: 760px) {
+  .overview-heading-row {
+    display: grid;
+    align-items: stretch;
+  }
+
+  .overview-filter-label,
+  .overview-filter {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+
+/* Version 9 timeline projection refinements */
+.swimlane-grid.transposed-projection .swimlane-resource-header,
+.swimlane-grid.transposed-projection .swimlane-time-vertical {
+  border-right: 1px solid #edf1f6;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.swimlane-grid.transposed-projection .swimlane-resource-header {
+  width: 104px;
+  min-width: 104px;
+  padding: 8px 6px;
+  font-size: 0.72rem;
+  line-height: 1.15;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.swimlane-grid.transposed-projection .swimlane-time-vertical {
+  width: 104px;
+  min-width: 104px;
+  min-height: 72px;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.swimlane-grid.transposed-projection .swimlane-cell.compact-cell {
+  width: 104px;
+  min-width: 104px;
+  min-height: 72px;
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.swimlane-grid.transposed-projection .compact-cell .swimlane-block {
+  flex: 0 0 88px;
+  width: 88px;
+  min-height: 42px;
+  padding: 6px 7px;
+  border-left-width: 5px;
+}
+
+.swimlane-grid.transposed-projection .block-care-type {
+  display: none;
+}
+
+.block-label-list {
+  display: grid;
+  gap: 2px;
+}
+
+.block-code {
+  display: inline;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.block-detail {
+  font-size: 0.72rem;
+  line-height: 1.12;
+}
+
+.swimlane-block:hover .block-code,
+.swimlane-block:hover .block-detail,
+.swimlane-block.selected .block-code,
+.swimlane-block.selected .block-detail {
+  color: white;
+}
+
+/* Version 10: keep object perspectives as rows and admission dates as columns. */
+.swimlane-cell.compact-cell {
+  min-width: 112px;
+  width: auto;
+  min-height: 72px;
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  overflow: visible;
+}
+
+.compact-cell .swimlane-block {
+  flex: 0 0 88px;
+  width: 88px;
+  min-height: 42px;
+  padding: 6px 7px;
+  border-left-width: 5px;
+}
+
+.compact-cell .block-care-type {
+  display: none;
+}
+
+.swimlane-time {
+  min-width: 112px;
+  width: auto;
+}
+
+/* Version 11 refinements */
+.overview-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.swimlane-scroll {
+  position: relative;
+}
+
+.swimlane-corner,
+.swimlane-resource {
+  position: sticky;
+  left: 0;
+  z-index: 20;
+}
+
+.swimlane-corner {
+  background: #f8fafc;
+  z-index: 30;
+}
+
+.swimlane-resource {
+  background: #fbfcfe;
+  box-shadow: 8px 0 12px rgba(38, 55, 77, 0.10);
+}
+
+@media (max-width: 760px) {
+  .overview-filter-group {
+    display: grid;
+    justify-content: stretch;
+  }
+}
+
+/* Header controls: patient selection and encounter filters */
+.page-header {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.page-title-block {
+  max-width: 780px;
+}
+
+.page-introduction {
+  margin-bottom: 0;
+}
+
+.page-controls {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(340px, 380px);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.patient-panel,
+.filter-panel {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 18px;
+  border: 1px solid #d9e0eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(38, 55, 77, 0.08);
+}
+
+.control-panel-title {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.control-panel-description {
+  margin: -2px 0 2px;
+  color: #617089;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.control-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #617089;
+}
+
+.filter-panel .overview-filter-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.filter-panel {
+  width: 100%;
+  max-width: 500px;
+  justify-self: end;
+}
+
+.filter-panel .overview-filter {
+  min-width: 0;
+  width: 100%;
+}
+
+.filter-field {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.filter-field .field-label {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .page-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-panel {
+    max-width: none;
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 560px) {
+  .filter-panel .overview-filter-group {
+    grid-template-columns: 1fr;
+  }
+}
